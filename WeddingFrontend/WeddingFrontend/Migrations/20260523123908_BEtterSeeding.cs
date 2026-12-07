@@ -49,7 +49,8 @@ namespace WeddingFrontend.Migrations
                     { "Anne Marie Vaughan", false,  "",    "Kevin Vaughan & Family", false, "" },
                     { "Kevin Vaughan", false,  "",    "Kevin Vaughan & Family", false, "" },
                     { "Aidan Vaughan", false,  "",    "Kevin Vaughan & Family", false, "" },
-                    { "Ben Vaughan", false,  "",    "Ben Vaughan", false, "" },
+                    { "Ben Vaughan", false,  "",    "Ben Vaughan & +1", false, "" },
+                    { "Nyesha Washington", false,  "",    "Ben Vaughan & +1", false, "" },
                     { "Annette 'Nettyballs' Simonson", false,  "",    "Annette Simonson", false, "" },
                     { "Steven 'The Hog' McCormick", false,  "",    "Steven McCormick", false, "" },
                     { "David Breese", false,  "",    "David Breese", false, "" },
@@ -108,7 +109,8 @@ namespace WeddingFrontend.Migrations
                     { "Chris Grandstaff", false,  "",    "Grandstaff Family", false, "" },
                     { "Jeff Simonson", false,  "",    "Simonson Family", false, "" },
                     { "Jamie Simonson", false,  "",    "Simonson Family", false, "" },
-
+                    { "Ian Ressler", false,  "",    "Lesser Ressler Family", false, "" },
+                    { "Kaylee Ressler", false,  "",    "Lesser Ressler Family", false, "" },
                 }
             );
         }
