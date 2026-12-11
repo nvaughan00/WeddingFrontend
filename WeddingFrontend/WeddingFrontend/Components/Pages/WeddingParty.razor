@@ -14,7 +14,7 @@
                 {
                     <div class="wp-card">
                         <div class="wp-img-wrap">
-                            <img src="@person.ImagePath" alt="@person.Name" class="wp-img" />
+                            <img src="@person.ImagePath" alt="@person.Name" class="wp-img" loading="lazy" decoding="async" />
                         </div>
                         <div class="wp-info">
                             <p class="wp-name">@person.Name</p>
@@ -33,7 +33,7 @@
                 {
                     <div class="wp-card">
                         <div class="wp-img-wrap">
-                            <img src="@person.ImagePath" alt="@person.Name" class="wp-img" />
+                            <img src="@person.ImagePath" alt="@person.Name" class="wp-img" loading="lazy" decoding="async" />
                         </div>
                         <div class="wp-info">
                             <p class="wp-name">@person.Name</p>
@@ -53,7 +53,7 @@
             {
                 <div class="wp-mention" @onclick="() => OnCardClick(mention)">
                     <div class="wp-mention-img-wrap">
-                        <img src="@mention.ImagePath" alt="@mention.Name" class="wp-mention-img" />
+                        <img src="@mention.ImagePath" alt="@mention.Name" class="wp-mention-img" loading="lazy" decoding="async" />
                     </div>
                     <p class="wp-mention-name">@mention.Name</p>
                     <p class="wp-mention-note">@mention.Note</p>
@@ -81,28 +81,28 @@
 
     private List<WeddingPartyMember> groomsmen = new()
     {
-        new("Steven 'The Hog' McCormick", "Best Man", "Once lost in the championship round of a national Muay Thai torunament.", "images/steve.png"),
-        new("Ben Vaughan", "Groomsman", "Lizard mother to many, father to none.", "images/ben.png"),
-        new("Aidan Vaughan", "Groomsman", "Thinks he's stronger than David. They're going to arm wrestle at the wedding.", "images/aidan.png"),
-        new("David 'The Drink' Breese", "Groomsman", "Can definitely hit a front lever. Ask him about it.", "images/david.png"),
-        new("Max Frost", "Groomsman", "Better known for his hit poem, The Road Taken", "images/max.png"),
-        new("Parker Day", "Groomsman", "Legend says he's still trying to max on Oldschool Runescape.", "images/parker.png"),
+        new("Steven 'The Hog' McCormick", "Best Man", "Once lost in the championship round of a national Muay Thai torunament.", "images/steve.webp"),
+        new("Ben Vaughan", "Groomsman", "Lizard mother to many, father to none.", "images/ben.webp"),
+        new("Aidan Vaughan", "Groomsman", "Thinks he's stronger than David. They're going to arm wrestle at the wedding.", "images/aidan.webp"),
+        new("David 'The Drink' Breese", "Groomsman", "Can definitely hit a front lever. Ask him about it.", "images/david.webp"),
+        new("Max Frost", "Groomsman", "Better known for his hit poem, The Road Taken", "images/max.webp"),
+        new("Parker Day", "Groomsman", "Legend says he's still trying to max on Oldschool Runescape.", "images/parker.webp"),
     };
 
     private List<WeddingPartyMember> bridesmaids = new()    {
-        new("Emily Ganson", "Matron of Honor", "Can talk with her mouth closed. Please ask her to demonstrate.", "images/emily.png"),
-        new("Jordan Tomlin", "Bridesmaid", "Whitney & Jordan have a lot of things in common, but most importantly, they both gave birth to the cutest babies on Earth.", "images/jordan.png"),
-        new("Hannah Wilder", "Bridesmaid", "Can and will \"break it down\"", "images/hannah.png"),
-        new("Maddie Dusselier", "Bridesmaid", "Saw each Fifty Shades of Grey movie in theatres -- on Valentines Day -- with Whitney.", "images/maddie.png"),
-        new("Ashley Cave", "Bridesmaid", "Pretty sure she can still lick her elbow.", "images/ashley.png"),
-        new("Kelsey Edwards", "Bridesmaid", "No storm could stop Whit and I from seeing her boy band loves in concert. Nothing could stop the tears she shed watching them serenade her, and nothing could stop me from loving that memory of us!", "images/kelsey.png"),
+        new("Emily Ganson", "Matron of Honor", "Can talk with her mouth closed. Please ask her to demonstrate.", "images/emily.webp"),
+        new("Jordan Tomlin", "Bridesmaid", "Whitney & Jordan have a lot of things in common, but most importantly, they both gave birth to the cutest babies on Earth.", "images/jordan.webp"),
+        new("Hannah Wilder", "Bridesmaid", "Can and will \"break it down\"", "images/hannah.webp"),
+        new("Maddie Dusselier", "Bridesmaid", "Saw each Fifty Shades of Grey movie in theatres -- on Valentines Day -- with Whitney.", "images/maddie.webp"),
+        new("Ashley Cave", "Bridesmaid", "Pretty sure she can still lick her elbow.", "images/ashley.webp"),
+        new("Kelsey Edwards", "Bridesmaid", "No storm could stop Whit and I from seeing her boy band loves in concert. Nothing could stop the tears she shed watching them serenade her, and nothing could stop me from loving that memory of us!", "images/kelsey.webp"),
     };
 
     private List<SpecialMention> specialMentions = new()
     {
-        new("John & Susan Edwards", "For being the best parents.", "images/test.jpg"),
-        new("Kevin & Anne Marie Vaughan", "For also being the best parents.", "images/manpa.png"),
-        new("Meepo", "For his endless nights of yowling & waking up the baby.", "images/meepo.png"),
+        new("John & Susan Edwards", "For being the best parents.", "images/sueandjohn.webp"),
+        new("Kevin & Anne Marie Vaughan", "For also being the best parents.", "images/manpa.webp"),
+        new("Meepo", "For his endless nights of yowling & waking up the baby.", "images/meepo.webp"),
         new("Glimbo", "Protector of us all. King to many.", "images/glimbo2.png")
     };
 

@@ -237,16 +237,14 @@
     overflow: hidden;
 }
 
-.desktop-image {
-    width: 600px;
-    height: 600px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 12px;
-    display: none;
+.image-container picture {
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
 
-.mobile-image {
+.story-image {
+    display: block;
     width: calc(100% - 16px);
     max-width: 400px;
     height: auto;
@@ -256,12 +254,10 @@
 }
 
 @media (min-width: 768px) {
-    .desktop-image {
-        display: block !important;
-    }
-
-    .mobile-image {
-        display: none !important;
+    .story-image {
+        width: 600px;
+        max-width: 600px;
+        height: 600px;
     }
 }
 }

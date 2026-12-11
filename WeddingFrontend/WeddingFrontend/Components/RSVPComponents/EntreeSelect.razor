@@ -12,7 +12,7 @@
                 <div class="entree-option @(SelectedEntree == option.Name ? "selected" : "") @(justSelectedEntree == option.Name ? "entree-just-selected-active" : "") @(!Enabled ? "entree-option-disabled" : "")"
                 @onclick="() => { if (Enabled) SelectEntree(option.Name); }">
                     <div class="entree-image-wrap">
-                        <img class="entree-image" src="images/@(option.Name.ToLower()).jpg" alt="@option" />
+                        <img class="entree-image" src="images/@(option.Name.ToLower()).webp" alt="@option" />
                     </div>
                     <p class="entree-label">@option.Name</p>
                     <p class="entree-label"><i>@option.Description</i></p>
@@ -27,7 +27,7 @@
                 <div class="entree-option @(SelectedEntree == option.Name ? "selected" : "") @(justSelectedEntree == option.Name ? "entree-just-selected-active" : "") @(!Enabled ? "entree-option-disabled" : "")"
                      @onclick="() => { if (Enabled) SelectEntree(option.Name); }">
                     <div class="entree-image-wrap">
-                        <img class="entree-image" src="images/@(option.Name.ToLower()).jpg" alt="@option" />
+                        <img class="entree-image" src="images/@(option.Name.ToLower()).webp" alt="@option" />
                     </div>
                     <p class="entree-label">@option.Name</p>
                     <p class="entree-label"><i>@option.Description</i></p>
@@ -45,7 +45,7 @@
                 <div class="entree-option @(SelectedDesert == option.Name ? "selected" : "") @(justSelectedDesert == option.Name ? "entree-just-selected-active" : "") @(!Enabled ? "entree-option-disabled" : "")"
                      @onclick="() => { if (Enabled) SelectDesert(option.Name); }">
                     <div class="entree-image-wrap">
-                        <img class="entree-image" src="images/@(option.Name.ToLower()).jpg" alt="@option" />
+                        <img class="entree-image" src="images/@(option.Name.ToLower()).webp" alt="@option" />
                     </div>
                     <p class="entree-label">@option.Name</p>
                     <p class="entree-label"><i>@option.Description</i></p>
@@ -88,8 +88,8 @@
     {
         Entrees = new List<Entree>()
         {
-            new("Steak", "8 oz. Peppercorn Encrusted Filet served with Au Gratin Potatoes & Sautéed Mushrooms."),
-            new("Salmon", "Pan-Seared Salmon Served with Dijon Aioli or Sun-Dried Tomato Compote, Mashed Potatoes & Grilled Asparagus"),
+            new("Steak", "8 oz. Peppercorn Encrusted Filet served with Au Gratin Potatoes & Green Beans."),
+            new("Salmon", "Pan-Seared Salmon Served with Dijon Aioli or Sun-Dried Tomato Compote, Mashed Potatoes & Grilled Asparagus."),
             new("Pasta", "Linguine Pasta Tossed with Green Peas and Argentine Reggianito Cheese in a Roasted Garlic Cream Sauce, topped with Crispy Pancetta."),
         };
 

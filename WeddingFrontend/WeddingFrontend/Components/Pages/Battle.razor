@@ -41,10 +41,11 @@
             In early November, Nick slipped on a banana peel. This led to the formation of their most cherished creation - Eloise. Now, they're on a quest to unify the family name, bringing peace and prosperity to their estate forevermore.
         </div>
         <div class="image-container">
-            <!-- Desktop image -->
-            <img src="images/nickney.png" class="desktop-image" />
-            <!-- Mobile image -->
-            <img src="images/nickney2.png" class="mobile-image" />
+            <!-- One image: the browser downloads only the version that matches the screen width -->
+            <picture>
+                <source media="(min-width: 768px)" srcset="images/nickney.webp" />
+                <img src="images/nickney2.webp" class="story-image" alt="Nick and Whitney" decoding="async" />
+            </picture>
         </div>
     </div>
 </div>

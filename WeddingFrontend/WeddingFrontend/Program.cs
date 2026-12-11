@@ -21,6 +21,19 @@ builder.Services.AddScoped<GlimboService>();
 
 var app = builder.Build();
 
+// Send the bare domain to the www site (301 keeps the path and query string).
+// Needs twoidiotsinlove.com added as a custom domain in Azure, see notes.
+app.Use(async (context, next) =>
+{
+    if (string.Equals(context.Request.Host.Host, "twoidiotsinlove.com", StringComparison.OrdinalIgnoreCase))
+    {
+        var target = $"https://www.twoidiotsinlove.com{context.Request.PathBase}{context.Request.Path}{context.Request.QueryString}";
+        context.Response.Redirect(target, permanent: true);
+        return;
+    }
+    await next();
+});
+
 using (var scope = app.Services.CreateScope())
 {
     var db = scope.ServiceProvider.GetRequiredService<AppDbContext>();
@@ -41,7 +54,9 @@ else
 
 app.UseHttpsRedirection();
 
-app.UseStaticFiles();
+// MapStaticAssets serves wwwroot using the build-time manifest, including the
+// pre-compressed (gzip/brotli) css and js. UseStaticFiles was running first and
+// answering those requests uncompressed, so it has been removed.
 app.UseAntiforgery();
 app.MapStaticAssets();
 
